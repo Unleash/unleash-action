@@ -3417,10 +3417,10 @@ unicode-property-aliases-ecmascript@^2.0.0:
   resolved "https://registry.yarnpkg.com/unicode-property-aliases-ecmascript/-/unicode-property-aliases-ecmascript-2.1.0.tgz#43d41e3be698bd493ef911077c9b131f827e8ccd"
   integrity sha512-6t3foTQI9qne+OZoVQB/8x8rk2k1eVy1gRXhV3oFQ5T6R1dqQ1xtin3XqSlx3+ATBkliTaR/hHyJBm+LVPNM8w==
 
-unleash-proxy-client@^3.8.2:
-  version "3.8.2"
-  resolved "https://registry.yarnpkg.com/unleash-proxy-client/-/unleash-proxy-client-3.8.2.tgz#1e8b645f9904fb3bcb11b78342d95cf789058f9d"
-  integrity sha512-xwFk4Zq7mdZxWU69g9On1TT3VSARBm2c+U1oY6PbaBA+FZrODpUHw7xMhIg74Ai56w0RlPMZ4znzHZ3R9PBGpA==
+unleash-proxy-client@^3.8.3:
+  version "3.8.3"
+  resolved "https://registry.yarnpkg.com/unleash-proxy-client/-/unleash-proxy-client-3.8.3.tgz#b765cfcaae34bade6e41fa180959cef4c4fe9545"
+  integrity sha512-KA9T8N21y7EzDkHJ1JcJWzGIFE2pj16PcLycyhWagATJjFiZx54aYOqPzGsyer/CxlTtF5hfRMUa2loRdgJiJg==
   dependencies:
     tiny-emitter "^2.1.0"
 
